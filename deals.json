@@ -7,7 +7,7 @@
     "monthly_cost": 275,
     "deposit": null,
     "term_months": null,
-    "spec": "Fully electric, heated seats, adaptive cruise control, Apple CarPlay",
+    "spec": "Heated seats, adaptive cruise control, Apple CarPlay, fully electric",
     "available": "2026-11-10",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7706096271013973270"
@@ -20,20 +20,20 @@
     "monthly_cost": 440,
     "deposit": 5500,
     "term_months": 18,
-    "spec": "Sunroof, heated/cooled seats, premium audio, head-up display, matrix LED headlights",
+    "spec": "Sunroof, heated/cooled seats, premium sound system, matrix LED headlights",
     "available": "2026-11-09",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7705717362732829954"
   },
   {
     "brand": "Mercedes",
-    "model": "GLE 400E AMG Line Premium",
+    "model": "GLE 400E AMG line premium",
     "body_type": "SUV",
     "price_new": 70000,
     "monthly_cost": 379,
     "deposit": 4500,
     "term_months": 12,
-    "spec": "Sunroof, 360 camera, premium sound system, warranty, road tax and 8000 miles/year included",
+    "spec": "Sunroof, sound system, 360 camera",
     "available": "2026-11-09",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7705753440919571734"
@@ -59,7 +59,7 @@
     "monthly_cost": 260,
     "deposit": null,
     "term_months": 24,
-    "spec": "warranty and road tax included",
+    "spec": "Warranty and road tax included",
     "available": "2026-11-08",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704787820170317078"
@@ -67,12 +67,12 @@
   {
     "brand": "Audi",
     "model": "Q6 e-tron",
-    "body_type": "SUV",
+    "body_type": null,
     "price_new": 70000,
     "monthly_cost": 440,
     "deposit": null,
-    "term_months": 80,
-    "spec": "Heated/cooled seats, premium sound, HUD, sunroof, 400-mile EV range",
+    "term_months": null,
+    "spec": "Top spec with heated/cooled seats, premium sound system, heads-up display, panoramic sunroof, 400-mile electric range",
     "available": "2026-11-08",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7705361044268387606"
@@ -85,7 +85,7 @@
     "monthly_cost": 400,
     "deposit": 4500,
     "term_months": 24,
-    "spec": "Heat seats, adaptive cruise control, bucket seats, performance pack as standard",
+    "spec": "Heat seats, adaptive cruise control, performance pack standard",
     "available": "2026-11-08",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7705403950115097878"
@@ -98,7 +98,7 @@
     "monthly_cost": 298,
     "deposit": null,
     "term_months": 80,
-    "spec": "Heated/cooled seats, panoramic sunroof, sound system, head-up display",
+    "spec": "Top spec with heated/cooled seats, panoramic sunroof, premium sound system, heads up display",
     "available": "2026-11-08",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7705528359555566870"
@@ -111,10 +111,23 @@
     "monthly_cost": 367,
     "deposit": 3600,
     "term_months": 36,
-    "spec": "Heated/cooled seats, 360 camera, heads-up display, 500+ mile range",
+    "spec": "Head-up display, heated/cooled seats, 360 camera, includes warranty and road tax",
     "available": "2026-11-07",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704965614628031766"
+  },
+  {
+    "brand": "Seat",
+    "model": "Ateca TopSpec FR",
+    "body_type": "SUV",
+    "price_new": 30000,
+    "monthly_cost": 160,
+    "deposit": 2000,
+    "term_months": 24,
+    "spec": "DSG gearbox, Adaptive Cruise Control, Apple CarPlay, reverse parking aid",
+    "available": "2026-11-07",
+    "creator": "@the.car.market",
+    "video": "https://www.tiktok.com/@the.car.market/video/7705095610650709270"
   },
   {
     "brand": "Volkswagen",
@@ -124,7 +137,7 @@
     "monthly_cost": 258,
     "deposit": 3200,
     "term_months": 24,
-    "spec": "Brand new 7.6 plate, warranty & road tax included",
+    "spec": "New 7.6 plate, warranty and road tax included",
     "available": "2026-11-07",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7705118150857297154"
@@ -137,7 +150,7 @@
     "monthly_cost": 550,
     "deposit": 6700,
     "term_months": 48,
-    "spec": "Includes warranty, road tax, 6000 miles/year",
+    "spec": "Brand new, warranty and road tax included",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704002515456773398"
@@ -150,7 +163,7 @@
     "monthly_cost": 270,
     "deposit": 3200,
     "term_months": 48,
-    "spec": "Heated seats, adaptive cruise control, iDrive 8",
+    "spec": "Heated seats, adaptive cruise control, iDrive 8, M Sport trim",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704027231147789590"
@@ -163,7 +176,7 @@
     "monthly_cost": 399,
     "deposit": 4000,
     "term_months": null,
-    "spec": "Brand new, 2.8D diesel, includes warranty and road tax, business lease only",
+    "spec": "New 7.6 plate, warranty and road tax included, 10,000 mileage allowance",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704058320516058390"
@@ -171,19 +184,19 @@
   {
     "brand": "Audi",
     "model": "Q6 e-tron Sportback Pro",
-    "body_type": "Sportback",
+    "body_type": "SUV",
     "price_new": null,
     "monthly_cost": 420,
     "deposit": null,
     "term_months": 18,
-    "spec": "400+ miles electric range, heated/cooled seats, sound system, heads-up display, sunroof",
+    "spec": "400-mile electric range, heated/cooled seats, panoramic sunroof, heads-up display",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704256245133298966"
   },
   {
     "brand": "Volkswagen",
-    "model": "T-Roc R-Line",
+    "model": "Tera on Rline",
     "body_type": "SUV",
     "price_new": null,
     "monthly_cost": 279,
@@ -202,36 +215,23 @@
     "monthly_cost": 570,
     "deposit": 7000,
     "term_months": 36,
-    "spec": "Heated seats, premium audio",
+    "spec": "Harman Kardon audio system, heated seats, warranty & road tax included",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704390493605481750"
   },
   {
     "brand": "BMW",
-    "model": "120i mspo",
+    "model": "120i M Sport",
     "body_type": null,
     "price_new": null,
     "monthly_cost": 330,
     "deposit": null,
     "term_months": 48,
-    "spec": "8,000 miles a year",
+    "spec": "M Sport, 8,000 miles per year",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704602510752812310"
-  },
-  {
-    "brand": "BYD",
-    "model": "TopSpec X",
-    "body_type": null,
-    "price_new": 50000,
-    "monthly_cost": 275,
-    "deposit": 3300,
-    "term_months": null,
-    "spec": "Heated/cooled seats, head-up display, 0-60 in 3.5s",
-    "available": "2026-11-05",
-    "creator": "@the.car.market",
-    "video": "https://www.tiktok.com/@the.car.market/video/7704655058251713814"
   },
   {
     "brand": "Audi",
@@ -241,7 +241,7 @@
     "monthly_cost": 250,
     "deposit": 3000,
     "term_months": 24,
-    "spec": "Tech pack: matrix LED headlights, heads-up display, premium speakers, heated seats, reverse camera, adaptive cruise",
+    "spec": "Sono speakers, matrix LED headlights, heads-up display, heated seats, adaptive cruise",
     "available": "2026-11-05",
     "creator": "@the.car.market",
     "video": "https://www.tiktok.com/@the.car.market/video/7704711932330216726"
